@@ -1,6 +1,21 @@
 # mcp-miku-mall
 
+[![npm version](https://img.shields.io/npm/v/mcp-miku-mall.svg)](https://www.npmjs.com/package/mcp-miku-mall)
+[![npm downloads](https://img.shields.io/npm/dm/mcp-miku-mall.svg)](https://www.npmjs.com/package/mcp-miku-mall)
+
 MCP（Model Context Protocol）Server：把 **Miku Mall 电商演示库**的商品 / 订单 / 支付数据以 MCP 工具形式暴露给 AI 助手。**只读**（仅执行 SELECT），配套 [spring-ai-alibaba-agent](https://github.com/chenhao6682108/spring-ai-alibaba-agent) 项目。
+
+## 安装
+
+```bash
+npx -y mcp-miku-mall
+```
+
+或作为依赖安装：
+
+```bash
+npm install mcp-miku-mall
+```
 
 ## 支持的 MCP 工具
 
