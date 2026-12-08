@@ -1,0 +1,42 @@
+{
+  "name": "mcp-miku-mall",
+  "version": "0.1.0",
+  "description": "MCP server for the Miku Mall e-commerce demo: query items, orders, payments and users from MySQL",
+  "type": "module",
+  "bin": {
+    "mcp-miku-mall": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "test:client": "node test/client-test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mysql",
+    "ecommerce",
+    "miku-mall"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chenhao6682108/mcp-miku-mall.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.4.5"
+  }
+}
